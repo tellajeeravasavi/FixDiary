@@ -17,6 +17,9 @@ export function errorHandler(error, req, res, next) {
   } else if (error.name === "ValidationError") {
     status = 400;
     message = "Request validation failed";
+  } else if (error.name === "CastError") {
+    status = 400;
+    message = "Request contains an invalid identifier";
   }
 
   if (res.headersSent) {
