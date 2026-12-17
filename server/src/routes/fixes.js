@@ -83,6 +83,7 @@ function serializeFix(fix, userId) {
   const feedbackSummary = getFeedbackSummary(fix, userId);
   return {
     ...result,
+    isOwner: String(result.owner) === String(userId),
     feedbackSummary: { worked: feedbackSummary.worked, didntWork: feedbackSummary.didntWork },
     myFeedback: feedbackSummary.mine
   };
