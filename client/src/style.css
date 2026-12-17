@@ -1,0 +1,33 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #242a29;
+  background: #f5f4f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  width: min(100% - 2rem, 48rem);
+  margin: 0 auto;
+  padding: clamp(4rem, 12vh, 8rem) 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  letter-spacing: -0.06em;
+}
+
+p {
+  max-width: 34rem;
+  color: #59615e;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  line-height: 1.6;
+}
