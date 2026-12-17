@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node src/index.js",
     "dev": "node --watch src/index.js",
+    "test": "node --test",
     "check": "node --check src/index.js && node --check src/app.js && node --check src/config/db.js && node --check src/middleware/asyncHandler.js && node --check src/middleware/errorHandler.js && node --check src/middleware/requireAuth.js && node --check src/models/User.js && node --check src/models/Fix.js && node --check src/routes/auth.js && node --check src/routes/fixes.js && node --check src/utils/fingerprint.js"
   },
   "dependencies": {
